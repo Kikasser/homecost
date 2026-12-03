@@ -1,2 +1,15 @@
-# homecost
-HomeCost — costes reales del hogar y presupuestos. Cloudflare Pages.
+# HomeCost
+
+Versión: **Workspace**.
+
+Producción: https://homecost-fvm.pages.dev/
+
+Los archivos publicados están en `site/`. No requieren compilación. Para Cloudflare Pages, usar `site` como directorio de salida.
+
+Despliegue directo de un proyecto existente (requiere autorización de Cloudflare):
+
+```sh
+npx wrangler pages deploy site --project-name=homecost-fvm
+```
+
+Conservar URL, rutas, sitemap, ads.txt, robots.txt y metadatos de Search Console para no interrumpir el posicionamiento.

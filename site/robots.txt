@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://homecost-fvm.pages.dev/sitemap.xml
