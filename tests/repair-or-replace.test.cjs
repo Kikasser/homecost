@@ -1,0 +1,3 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');const path=require('node:path');const context={module:{exports:{}},console};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../site/repair-or-replace.js'),'utf8'),context);const {calculate}=context.module.exports;
+const v={years:5,repair:250,oldrun:180,oldfuture:200,oldresale:0,newprice:850,newrun:100,newfuture:50,newresale:100};assert.equal(calculate(v)[0],1350);assert.equal(calculate(v)[1],1300);assert.equal(calculate(v)[2],50);assert.equal(calculate({...v,years:0}),null);
+console.log("repair-or-replace regression passed");
