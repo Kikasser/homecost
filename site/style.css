@@ -49,7 +49,7 @@ body {
 .nova-section > h2 {margin:7px 0 20px}
 .nova-card {--category:var(--nova-accent);background:color-mix(in srgb,var(--nova-bg) 82%,var(--category));border:1px solid color-mix(in srgb,var(--nova-bg) 54%,var(--category));border-top:4px solid var(--category);box-shadow:0 4px 12px #0001}
 .nova-card .nova-kicker {align-self:flex-start;color:var(--nova-ink);background:var(--category);padding:4px 9px;border-radius:5px;font-size:10px;letter-spacing:.07em}
-.nova-card b {color:var(--category)}
+.nova-card b {color:color-mix(in srgb,var(--category) 75%,white)}
 .nova-card p {color:var(--nova-pale);opacity:.92}
 .nova-card:hover {border-color:var(--category);box-shadow:0 10px 26px #0003;transform:translateY(-3px)}
 .nova-grid .nova-card:nth-child(4n+2) {--category:var(--nova-secondary-tone)}
