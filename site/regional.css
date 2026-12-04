@@ -1,0 +1,18 @@
+.regional-panel{margin:25px 0;padding:clamp(16px,3vw,30px);border:1px solid color-mix(in srgb,var(--nova-accent,#2c997c) 65%,transparent);border-radius:20px;background:var(--nova-surface,#183b45);color:var(--nova-pale,#f2f8ed);box-shadow:0 8px 30px #0002;overflow-wrap:anywhere}
+.regional-panel h2{color:inherit;margin:0 0 9px;font-size:clamp(21px,3vw,28px)}
+.regional-panel p{line-height:1.55;margin:8px 0 16px;color:inherit}
+.regional-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:13px;margin:20px 0}
+.regional-fields label{display:flex;flex-direction:column;gap:7px;font-size:.88rem;font-weight:650;color:inherit;min-width:0}
+.regional-fields label[hidden]{display:none!important}
+.regional-fields input,.regional-fields select{width:100%;min-width:0;padding:10px 12px;border:1px solid #77909c;border-radius:8px;background:#f5f7f3;color:#152e35;font:inherit;min-height:44px;box-sizing:border-box}
+.regional-fields input:focus,.regional-fields select:focus,.regional-actions button:focus-visible{outline:3px solid #e9bc6e;outline-offset:2px}
+.regional-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin:12px 0}
+.regional-results div{background:color-mix(in srgb,var(--nova-bg,#16303a) 85%,#fff);padding:15px;border-radius:13px;border:1px solid #ffffff24;display:flex;flex-direction:column;gap:8px}
+.regional-results span{font-size:.84rem;color:inherit}
+.regional-results strong{font-size:clamp(18px,2vw,24px);font-variant-numeric:tabular-nums;color:var(--nova-accent,#b4edce)}
+.regional-note,.regional-sources{font-size:.86rem}
+.regional-sources a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.regional-actions button{border:0;background:var(--nova-accent,#b4edce);color:var(--nova-ink,#12352e);padding:12px 16px;border-radius:8px;font-weight:700;cursor:pointer;font-size:.9rem}
+.regional-actions button:disabled{opacity:.48;cursor:not-allowed}
+.regional-error{color:inherit;border-left:3px solid #f2ba68;padding-left:10px}
+.regional-error:empty{display:none}

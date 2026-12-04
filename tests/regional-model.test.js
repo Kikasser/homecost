@@ -1,0 +1,17 @@
+const assert=require('node:assert/strict'),R=require('../site/regional-model.js');
+const near=(a,b)=>assert.ok(Math.abs(a-b)<0.01,`${a} != ${b}`);
+near(R.itp(250000,'cat'),25000);near(R.itp(1000000,'cat'),105000);near(R.itp(500000,'ara'),40750);
+near(R.itp(500000,'ast'),45000);near(R.itp(500001,'ast'),50000.1);near(R.itp(300000,'cyl'),25000);
+near(R.itp(1000000,'val'),90000);near(R.itp(1000001,'val'),110000.11);
+near(R.itp(2000000,'bal'),210000);near(R.itp(600000,'ext'),52800);
+assert.equal(R.itp(250000,'nav'),null);
+near(R.sdlt(295000,'standard',false),4750);near(R.sdlt(300000,'additional',false),20000);near(R.sdlt(350000,'first',false),2500);near(R.sdlt(600000,'first',false),20000);near(R.sdlt(295000,'standard',true),10650);
+const base={price:250000,base:270000,stampBase:270000,country:'es',region:'cat',type:'used',manual:false,rate:0,stamp:0,kind:'standard',nonresident:false,other:1500};
+near(R.purchase(base).total,28500);near(R.purchase({...base,type:'new'}).total,30550);near(R.purchase({...base,manual:true,rate:5,stamp:1}).total,17700);
+assert.throws(()=>R.purchase({...base,type:'new',region:'can'}));
+near(R.mortgage(200000,3,25),948.42);near(R.mortgage(120000,0,10),1000);
+near(R.muni(100000,.7,20,50,100).total,710);
+near(R.bill(100,20,5,21,2,0).total,154.46);
+near(R.growth(100,10,2).sum,210);near(R.growth(100,10,2).end,121);
+assert.throws(()=>R.bill(100,0,5,21,0,101));assert.throws(()=>R.mortgage(100,2,0));
+console.log('Regional model: all assertions passed.');
